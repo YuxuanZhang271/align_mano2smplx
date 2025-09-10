@@ -56,7 +56,7 @@ root_folder
 conda env create -f environment.yml
 ```
 
-Or you can refer to `requirements.txt`. Generally you may need following packages: `numpy, torch, open3d, smplx, scipy, chumpy`, and I recommend the python version should be `3.10`.
+Or you can refer to `requirements.txt`. Generally you may need following packages: `numpy<1.24 (suggestion: numpy==1.23.5), torch, open3d, smplx, scipy, chumpy, opencv-python`, and I recommend the python version should be `3.10`.
 
 Besides, you need to download [SMPLX](https://smpl-x.is.tue.mpg.de) and [MANO](https://mano.is.tue.mpg.de) model from official websites. Put them into following folders: 
 ```bash
@@ -89,7 +89,13 @@ python align_hand2body.py
 ```
 
 ## Outputs
+We use [People Object Interation Dataset](https://medialab.sjtu.edu.cn/files/Free%20Viewpoint%20RGB-D%20Video%20Dataset/) from [sjtu-medialab](https://github.com/sjtu-medialab) as our demo. You can download other original color and depth videos under the folder `Free Viewpoint RGB-D Video Dataset`. 
 
+<video src="./demo_data/original_video.mp4"></video> <br>
+Original Video
+
+<video src="./demo_data/output.mp4"></video> <br>
+Body & Hand Tracking Result
 
 ## License
 MIT License © 2025 Yuxuan Zhang
