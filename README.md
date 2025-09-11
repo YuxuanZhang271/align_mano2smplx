@@ -91,7 +91,7 @@ python align_hand2body.py
 ## Outputs
 We use [People Object Interation Dataset](https://medialab.sjtu.edu.cn/files/Free%20Viewpoint%20RGB-D%20Video%20Dataset/) from [sjtu-medialab](https://github.com/sjtu-medialab) as our demo. The video shown below is at the path `Free Viewpoint RGB-D Video Dataset/Two Basketball Players/RGB/0.mp4`. You can also download other original color and depth videos under the folder `Free Viewpoint RGB-D Video Dataset`. 
 
-![gif](./demo_data/result.gif)
+![gif](./demo_data/result.gif) <br>
 Demo1: Two Basketball Players
 
 ## License
