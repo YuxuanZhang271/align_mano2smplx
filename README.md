@@ -89,13 +89,10 @@ python align_hand2body.py
 ```
 
 ## Outputs
-We use [People Object Interation Dataset](https://medialab.sjtu.edu.cn/files/Free%20Viewpoint%20RGB-D%20Video%20Dataset/) from [sjtu-medialab](https://github.com/sjtu-medialab) as our demo. You can download other original color and depth videos under the folder `Free Viewpoint RGB-D Video Dataset`. 
+We use [People Object Interation Dataset](https://medialab.sjtu.edu.cn/files/Free%20Viewpoint%20RGB-D%20Video%20Dataset/) from [sjtu-medialab](https://github.com/sjtu-medialab) as our demo. The video shown below is at the path `Free Viewpoint RGB-D Video Dataset/Two Basketball Players/RGB/0.mp4`. You can also download other original color and depth videos under the folder `Free Viewpoint RGB-D Video Dataset`. 
 
-<video src="./demo_data/original_video.mp4"></video> <br>
-Original Video
-
-<video src="./demo_data/output.mp4"></video> <br>
-Body & Hand Tracking Result
+![gif](./demo_data/result.gif)
+Demo1: Two Basketball Players
 
 ## License
 MIT License © 2025 Yuxuan Zhang
